@@ -238,6 +238,7 @@ const appData = [
       "No Reels feed, no Explore, no suggested posts, no ads",
       "Collects nothing: no analytics, no tracking, no third-party code",
     ],
+    author: { "@type": "Person", name: "Matteo Davoigneau", url: "https://davoigneau.com/" },
     publisher: { "@id": ids.organization },
     sameAs: [repository],
   },
