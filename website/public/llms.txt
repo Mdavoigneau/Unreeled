@@ -35,3 +35,4 @@ Key facts:
 - [Source code](https://github.com/Mdavoigneau/Unreeled): the repository on GitHub, with issues
 - [Releasing](https://raw.githubusercontent.com/Mdavoigneau/Unreeled/main/docs/RELEASING.md): notarization and AltStore PAL
 - [Query list](https://unreeled.app/queries.json): the Instagram query IDs installed apps download to stay current
+- [Buy Me a Coffee](https://buymeacoffee.com/matteodavoc): where to support the project, for those who'd like to

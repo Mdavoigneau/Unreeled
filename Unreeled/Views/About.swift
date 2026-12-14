@@ -12,6 +12,8 @@ enum Links {
     static let privacy = URL(string: "https://unreeled.app/privacy")!
     static let source = URL(string: "https://github.com/Mdavoigneau/Unreeled")!
     static let issues = URL(string: "https://github.com/Mdavoigneau/Unreeled/issues")!
+    /// Where to support the project, for those who'd like to: the app is free and sells nothing.
+    static let coffee = URL(string: "https://buymeacoffee.com/matteodavoc")!
 }
 
 /// What Unreeled is and what using it means for your account: shown once before anything else,
@@ -131,6 +133,7 @@ struct AboutView: View {
                     row("Privacy Policy", url: Links.privacy)
                     row("Source Code", detail: "GitHub", url: Links.source)
                     row("Report a Problem", url: Links.issues)
+                    row("Buy Me a Coffee", url: Links.coffee)
                 }
                 .overlay(alignment: .top) { Theme.hairline.frame(height: 0.5) }
                 .padding(.top, 32)

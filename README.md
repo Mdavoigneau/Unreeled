@@ -58,6 +58,10 @@ Issues and pull requests are welcome. Two rules keep everyone's accounts safer:
 
 Releasing a version is described in [docs/RELEASING.md](docs/RELEASING.md).
 
+## Support
+
+Unreeled is free, with no ads and nothing to buy. If it's useful to you, you can support it on [Buy Me a Coffee](https://buymeacoffee.com/matteodavoc).
+
 ## License
 
 Unreeled is free software: you can share and change it under the terms of the [GNU General Public License, version 3](LICENSE). Contributions are accepted under the same license.
