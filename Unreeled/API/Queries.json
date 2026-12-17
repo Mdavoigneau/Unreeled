@@ -61,12 +61,16 @@
     }
   },
   "PolarisPostRootQuery": {
-    "doc_id": "29034823439507504",
+    "doc_id": "29642498558718307",
     "path": "/graphql/query",
     "root_field": "xdt_api__v1__media__shortcode__web_info",
     "providers": {
+      "__relay_internal__pv__PolarisLegalReportEnabledrelayprovider": false,
       "__relay_internal__pv__PolarisAdDebugToolEnabledrelayprovider": false,
       "__relay_internal__pv__PolarisShortDramaEnabledrelayprovider": true,
+      "__relay_internal__pv__PolarisProductTagIndicatorEnabledrelayprovider": true,
+      "__relay_internal__pv__PolarisLinksInMediaEnabledrelayprovider": true,
+      "__relay_internal__pv__PolarisFeaturesViewCountEnabledrelayprovider": false,
       "__relay_internal__pv__PolarisThreadsStyleCommentsEnabledrelayprovider": false,
       "__relay_internal__pv__PolarisMultiCaptionCarouselEnabledrelayprovider": true
     }
@@ -200,6 +204,16 @@
   },
   "IGDirectReactionSendMutation": {
     "doc_id": "28788023287533800",
+    "path": "/api/graphql",
+    "providers": {}
+  },
+  "IGDirectMediaShareMutation": {
+    "doc_id": "29164221929874709",
+    "path": "/api/graphql",
+    "providers": {}
+  },
+  "IGDirectReelShareMutation": {
+    "doc_id": "28509600205408270",
     "path": "/api/graphql",
     "providers": {}
   }
