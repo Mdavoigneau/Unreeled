@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Effective 14 November 2026*
+*Effective 22 December 2026*
 
 Unreeled is a free, open-source app for using Instagram without Reels, suggestions or ads. It isn't made or endorsed by Instagram or Meta. This policy explains what happens to your information when you use it. The short version: **Unreeled collects nothing about you.** Your account goes only between your phone and Instagram. One thing is different if you turn it on: notifications pass through a relay, encrypted so that only your phone can read them.
 
@@ -15,15 +15,19 @@ Unreeled is a free, open-source app for using Instagram without Reels, suggestio
 
 What you do on Instagram through Unreeled is subject to [Instagram's own privacy policy](https://privacycenter.instagram.com/policy), as it would be on the website.
 
+## The demo
+
+"Try the Demo", under the login page, shows the app on made-up accounts, without logging in. It runs on your phone: nothing you do in it goes to Instagram, to us or to anyone else. What you write, record or choose in it stays in the app, and is deleted when you leave the demo, or at the app's next launch if you closed it instead.
+
 ## Notifications, if you turn them on
 
-Notifications are off unless you turn them on, and only some builds of Unreeled offer them. The app says what follows before you do.
+Notifications are off unless you turn them on. The app says what follows before you do.
 
 - **Keys.** Your phone makes a pair of keys and a secret, and keeps them in its Keychain, on this device only.
 - **Instagram.** Your phone gives Instagram a push address and the public key, from your own login, as a browser does when you allow notifications on instagram.com. Instagram then encrypts each notification for your phone and sends it to that address.
 - **On the way.** The address belongs to Mozilla's push service, which hands the encrypted notification to Unreeled's relay, which passes it to Apple's push service, which delivers it to your phone. None of the three can read it. Your phone decrypts it and shows it, and downloads the sender's picture from Instagram. The relay runs on Cloudflare. When you turn notifications on, and at most once a day after that, the relay may ask Apple whether it knows your phone's address, with a silent notification your phone doesn't show.
 - **What the relay keeps.** A random ID for your phone, your phone's address at Apple's push service, the push address, and when your phone was last seen: when it paired, or Apple last accepted a notification for it. It sees when a notification passes and how large it is, and only whoever runs the relay can see those counts and times. It never has the keys, your login, or anything that says which Instagram account the notifications are for, and it logs nothing from a notification.
-- **When the app contacts the relay.** When you turn notifications on or off, and at most once a day when you open the app, to keep the address current. Like any web request, this reaches the relay with your IP address; we don't log these requests or use them to identify anyone.
+- **When the app contacts the relay.** When you turn notifications on or off, and at most once a day when you open the app, to keep the address current. When you turn them on, the relay first sends your phone one notification through Apple with a one-time code, which the app sends back to show it's your phone asking; nothing of it is kept. Like any web request, this reaches the relay with your IP address; we don't log these requests or use them to identify anyone.
 - **Turning them off,** or logging out, deletes the keys from your phone and the relay's record of it. If you delete the app instead, the relay drops the record the first time Apple reports the app gone, or after 30 days without a sign of your phone.
 
 Mozilla, Apple and Cloudflare handle the encrypted notifications under their own privacy policies. If you built Unreeled yourself, the relay is the one your build was made with, run by whoever runs it.
