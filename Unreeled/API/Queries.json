@@ -61,16 +61,15 @@
     }
   },
   "PolarisPostRootQuery": {
-    "doc_id": "29642498558718307",
-    "path": "/graphql/query",
-    "root_field": "xdt_api__v1__media__shortcode__web_info",
+    "doc_id": "29878971921787941",
+    "path": "/api/graphql",
     "providers": {
       "__relay_internal__pv__PolarisLegalReportEnabledrelayprovider": false,
       "__relay_internal__pv__PolarisAdDebugToolEnabledrelayprovider": false,
       "__relay_internal__pv__PolarisShortDramaEnabledrelayprovider": true,
       "__relay_internal__pv__PolarisProductTagIndicatorEnabledrelayprovider": true,
       "__relay_internal__pv__PolarisLinksInMediaEnabledrelayprovider": true,
-      "__relay_internal__pv__PolarisFeaturesViewCountEnabledrelayprovider": false,
+      "__relay_internal__pv__PolarisFeaturesViewCountEnabledrelayprovider": true,
       "__relay_internal__pv__PolarisThreadsStyleCommentsEnabledrelayprovider": false,
       "__relay_internal__pv__PolarisMultiCaptionCarouselEnabledrelayprovider": true
     }

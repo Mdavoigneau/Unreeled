@@ -1,4 +1,4 @@
 {
-  "signed": "2026-12-17T07:12:14Z",
-  "signature": "38eV0XRO+kQDeefw19XlME+60anP8ix0O/XjiSKNb1o4XNKhrrBMjIXNx8DdhrOr2Gg0OZ/vRSxtedavQbd7BA=="
+  "signed": "2026-12-21T23:11:15Z",
+  "signature": "fSFKuQ7Y07ddchgyY1aW/M5Y1IB8yhsg7MpCH1hrx/5IW+Zdscc+ZXQG9blfuNt9mfYBwmqpNKATQ9ftBUAEDw=="
 }
